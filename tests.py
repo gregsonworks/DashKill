@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dashkill proof corpus.
+"""DashKill proof corpus.
 
 Case 001 is the real house failure: the Aquila draft from lead
 SRV-20261201-01 (aquila-leads.jsonl, draft_public_reply), in the em
