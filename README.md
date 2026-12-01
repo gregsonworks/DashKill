@@ -1,8 +1,8 @@
-# Dashkill
+# DashKill
 
 A hard gate for one rule: no em dashes in anything a human is meant to read.
 
-Humans do not write with em dashes. Models do, constantly, and readers can tell. Borrowed anti slop tools gesture at the problem in general and miss it in practice. Dashkill does one specific thing and proves it: it finds every em dash, and every en dash doing the same job, and it can rewrite the settled cases with the punctuation a person would have used in the first place.
+Humans do not write with em dashes. Models do, constantly, and readers can tell. Borrowed anti slop tools gesture at the problem in general and miss it in practice. DashKill does one specific thing and proves it: it finds every em dash, and every en dash doing the same job, and it can rewrite the settled cases with the punctuation a person would have used in the first place.
 
 Built by GregsonWorks after a client facing draft reached the owner with em dashes in it, one hour before he was set to post it as his own words. The fix was not another reminder. The fix was a gate.
 
