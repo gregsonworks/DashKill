@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Dashkill: the house em dash gate.
+"""DashKill: the house em dash gate.
 
 Scans text for em dashes (U+2014) and for en dashes (U+2013) used as
 sentence punctuation, reports them with file, line, and sentence, and
