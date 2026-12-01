@@ -267,7 +267,7 @@ def fix_sentence(sentence):
     right = sentence[e:].strip()
     if not left:
         return None, "dash opens the sentence"
-    if not right or all(ch in ".!?\"')]\" for ch in right):
+    if not right or all(ch in ".!?\"')]" for ch in right):
         return None, "dash ends the sentence (interruption or fragment)"
 
     # Numeric joins (scores, ranges) are never guessed.
